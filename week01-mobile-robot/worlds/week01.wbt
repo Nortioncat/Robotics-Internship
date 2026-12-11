@@ -1,0 +1,28 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.0021668827026899867 0.9969805831546293 -0.07762101153687904 1.1854372881175517
+  position -0.4683218156448 0.08751336902347992 0.7223157602410037
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+}
+E-puck {
+  hidden position_0_0 102.54178551953135
+  hidden position_0_1 138.9181409641091
+  hidden rotation_1 0 1 0 2.0108206046579613
+  hidden rotation_2 0 1 0 0.688064206158211
+  translation -0.2563390228807672 -0.005165397222526904 -6.396199578823439e-05
+  rotation 0.7846549983525826 -1.81066218951286e-07 -0.6199326847007471 -0.05835530717958637
+  controller "square_path"
+}
