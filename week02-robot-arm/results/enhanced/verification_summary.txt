@@ -1,0 +1,95 @@
+============================================================
+WEEK 02 - INDEPENDENT VERIFICATION
+============================================================
+T1 | Trial 1 | Error: 0.001325117 mm | PASS
+T2 | Trial 1 | Error: 0.001879062 mm | PASS
+T3 | Trial 1 | Error: 0.000776008 mm | PASS
+T4 | Trial 1 | Error: 0.001436378 mm | PASS
+T5 | Trial 1 | Error: 0.001083810 mm | PASS
+T2 | Trial 2 | Error: 0.001251270 mm | PASS
+T3 | Trial 2 | Error: 0.000775893 mm | PASS
+T4 | Trial 2 | Error: 0.001436378 mm | PASS
+T5 | Trial 2 | Error: 0.001083810 mm | PASS
+T1 | Trial 2 | Error: 0.001325116 mm | PASS
+T3 | Trial 3 | Error: 0.000968885 mm | PASS
+T4 | Trial 3 | Error: 0.001436437 mm | PASS
+T5 | Trial 3 | Error: 0.001083810 mm | PASS
+T1 | Trial 3 | Error: 0.001325116 mm | PASS
+T2 | Trial 3 | Error: 0.001879062 mm | PASS
+T4 | Trial 4 | Error: 0.000978445 mm | PASS
+T5 | Trial 4 | Error: 0.001083812 mm | PASS
+T1 | Trial 4 | Error: 0.001325116 mm | PASS
+T2 | Trial 4 | Error: 0.001879062 mm | PASS
+T3 | Trial 4 | Error: 0.000776008 mm | PASS
+T5 | Trial 5 | Error: 0.001081749 mm | PASS
+T1 | Trial 5 | Error: 0.001325116 mm | PASS
+T2 | Trial 5 | Error: 0.001879062 mm | PASS
+T3 | Trial 5 | Error: 0.000776008 mm | PASS
+T4 | Trial 5 | Error: 0.001436378 mm | PASS
+T6 | Trial 1: REJECTED
+
+============================================================
+OVERALL STATISTICAL ANALYSIS
+============================================================
+Summary records: 26
+Convergence records: 1104
+Passed: 25
+Failed: 0
+Rejected: 1
+Numerical verification discrepancies: 0
+Mean measured error: 0.001264276 mm
+Maximum measured error: 0.001879062 mm
+Minimum measured error: 0.000775893 mm
+RMSE: 0.001309888 mm
+Sample standard deviation: 0.000349720 mm
+X signed mean error: -0.000976027 mm
+Y signed mean error: 0.000493770 mm
+Z signed mean error: 0.000000000 mm
+Joint 1 mean absolute error: 0.000073864 deg
+Joint 2 mean absolute error: 0.000108678 deg
+
+============================================================
+PER-TARGET REPEATABILITY
+============================================================
+
+TARGET T1
+Trials: 5
+Mean positioning error: 0.001325116 mm
+RMS dispersion around centroid: 0.000000009 mm
+Maximum dispersion around centroid: 0.000000018 mm
+Mean settling time: 1.088 s
+
+TARGET T2
+Trials: 5
+Mean positioning error: 0.001753504 mm
+RMS dispersion around centroid: 0.000307074 mm
+Maximum dispersion around centroid: 0.000614147 mm
+Mean settling time: 0.602 s
+
+TARGET T3
+Trials: 5
+Mean positioning error: 0.000814560 mm
+RMS dispersion around centroid: 0.000379626 mm
+Maximum dispersion around centroid: 0.000759251 mm
+Mean settling time: 0.608 s
+
+TARGET T4
+Trials: 5
+Mean positioning error: 0.001344803 mm
+RMS dispersion around centroid: 0.000318760 mm
+Maximum dispersion around centroid: 0.000637520 mm
+Mean settling time: 0.838 s
+
+TARGET T5
+Trials: 5
+Mean positioning error: 0.001083398 mm
+RMS dispersion around centroid: 0.000026394 mm
+Maximum dispersion around centroid: 0.000052789 mm
+Mean settling time: 1.210 s
+
+============================================================
+INDEPENDENT NUMERICAL VERIFICATION PASSED
+Recorded and recalculated values agree.
+============================================================
+Verification CSV: /home/protibha/Documents/Internship/Robotics-Internship/week02-robot-arm/results/enhanced/independent_verification.csv
+Statistical report: /home/protibha/Documents/Internship/Robotics-Internship/week02-robot-arm/results/enhanced/verification_summary.txt
