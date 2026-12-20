@@ -26,7 +26,7 @@ and experimental evidence.
 | Week | Project | Status |
 |---|---|---|
 | 01 | [Mobile Robot Simulation and Programming](week01-mobile-robot/) | Completed |
-| 02 | [Robotic Arm Kinematics Modeling and Simulation](week02-robot-arm/) | Completed |
+| 02 | [Robotic Arm Kinematics Modeling and Simulation](week02-robot-arm/) | Enhanced validation completed |
 
 Additional weekly projects will be added as
 the internship progresses.
@@ -66,37 +66,60 @@ Mathematical modeling, simulation and experimental
 validation of a two-degree-of-freedom planar
 robotic manipulator.
 
-![Robotic Arm](week02-robot-arm/results/screenshots/03_supervisor_position_validation.webp)
+![Two-link robotic arm during enhanced experimental validation](week02-robot-arm/results/screenshots/09_enhanced_experimental_validation.webp)
 
 ### Key Achievements
 
 - Analytical forward kinematics
 - Analytical inverse kinematics
 - Custom two-link robotic arm construction
-- Cartesian position-based control
+- Cartesian target positioning through inverse kinematics and joint control
 - Joint position sensor integration
 - Supervisor-based position validation
 - Workspace and reachability analysis
-- Automated experimental testing
+- Automated experimental testing with five repetitions per reachable target
+- Independent numerical verification of recorded results
+- Signed Cartesian and joint-angle error analysis, convergence and repeatability
 - CSV data logging and graphical analysis
 
-### Experimental Performance
+### Enhanced Experimental Performance (V2)
 
 | Metric | Result |
-|---|---|
-| Reachable targets passed | 5/5 |
-| Unreachable targets rejected | 1/1 |
-| Reachable-target success rate | 100% |
-| Mean simulated positioning error | 1.322 µm |
-| Maximum simulated positioning error | 1.378 µm |
-| Acceptance tolerance | 1 mm |
+|---|---:|
+| Reachable targets tested | 5 |
+| Repetitions per reachable target | 5 |
+| Reachable trials passed | 25/25 |
+| Unreachable targets correctly rejected | 1/1 |
+| Reachable-trial success rate | 100% |
+| Mean simulated positioning error | 1.264 µm |
+| Maximum simulated positioning error | 1.879 µm |
+| RMSE | 1.310 µm |
+| Sample standard deviation | 0.350 µm |
+| Convergence samples | 1,104 |
+| Numerical verification discrepancies | 0 |
+| Position acceptance tolerance | 1 mm |
 
 These results describe the configured simulation,
-not real-world hardware positioning accuracy.
+not real-world hardware positioning accuracy. The original
+single-trial baseline (V1) is documented separately in the
+technical report; the two protocols use different trial counts
+and settling criteria.
+
+### Response to Week 01 Evaluation Feedback
+
+The Week 01 evaluator requested more precise error calculations
+and independent verification of results. Week 02 addresses these
+through signed residuals, Euclidean position errors, RMSE,
+repeated trials, direct Supervisor measurements and separate
+numerical checks of the recorded calculations. These checks
+verify consistency within the simulation rather than physical
+robot accuracy.
 
 [Explore Week 02 Project](week02-robot-arm/)
 
-[View Week 02 Technical Report](week02-robot-arm/docs/Week_02_Technical_Report_Submission.pdf)
+[View enhanced Week 02 Technical Report](week02-robot-arm/docs/Week_02_Technical_Report_Enhanced.pdf)
+
+[Enhanced experimental results](week02-robot-arm/results/enhanced/enhanced_test_results.csv) · [Independent verification](week02-robot-arm/results/enhanced/independent_verification.csv)
 
 ---
 
@@ -134,7 +157,7 @@ individual README.
 ## Internship Progress
 
 - [x] Week 01 – Mobile Robot Simulation
-- [x] Week 02 – Robotic Arm Kinematics
+- [x] Week 02 – Robotic Arm Kinematics and enhanced experimental validation
 
 ## References
 
