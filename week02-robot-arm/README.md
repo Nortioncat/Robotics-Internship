@@ -133,8 +133,8 @@ $$
 $$
 
 $$
-\theta_1=\operatorname{atan2}(y,x)-
-\operatorname{atan2}(L_2\sin\theta_2,
+\theta_1=\mathrm{atan2}(y,x)-
+\mathrm{atan2}(L_2\sin\theta_2,
 L_1+L_2\cos\theta_2)
 $$
 
